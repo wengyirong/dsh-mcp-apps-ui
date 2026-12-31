@@ -10,7 +10,7 @@
  * `dsh-mcp-client` (`mcp__<serverName>__<rawName>`) so the two are
  * interchangeable for non-Apps servers.
  *
- * @module dsh-apps-ui
+ * @module dsh-mcp-apps-ui
  */
 import type { Context } from '@deepseek-ai/cordis';
 import zz from '@deepseek-ai/schemastery';
@@ -43,7 +43,7 @@ export interface StreamableHttpConfig {
 export type Config = StdioConfig | StreamableHttpConfig;
 export declare const Config: zz<Config>;
 /** Cordis plugin name. */
-export declare const name = "dsh-apps-ui";
+export declare const name = "dsh-mcp-apps-ui";
 /** Services required: tool registry + HTTP server + agent registry for context injection. */
 export declare const inject: string[];
 /**
