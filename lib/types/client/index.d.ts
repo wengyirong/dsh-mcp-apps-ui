@@ -5,7 +5,7 @@
  * configures the McpAppCard component with a `sendUserMessage` callback that
  * routes into the DSH conversation service.
  *
- * @module dsh-apps-ui/client
+ * @module dsh-mcp-apps-ui/client
  */
 import type { Context as ClientContext } from '@deepseek-ai/cordis';
 /** Services required: slot registry + sessions + conversation assembly (transcript discovery + conversation send). */
