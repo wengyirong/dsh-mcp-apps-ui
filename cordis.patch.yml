@@ -1,11 +1,11 @@
-# dsh-apps-ui bundle: insert one unconfigured MCP Apps host row.
+# dsh-mcp-apps-ui bundle: insert one unconfigured MCP Apps host row.
 #
 # The row stays dormant until you set `serverName` plus `command` (stdio) or
 # `url` (streamable-http) in Settings -> Plugins, or override this row by id in
 # the profile's cordis.patch.yml (see examples/connect-server.patch.yml).
 #
 # One row connects to one MCP server. To run several servers, add more rows
-# with unique ids and the same package name `dsh-apps-ui`.
+# with unique ids and the same package name `dsh-mcp-apps-ui`.
 - insert:
-    - id: dsh-apps-ui
-      name: dsh-apps-ui
+    - id: dsh-mcp-apps-ui
+      name: dsh-mcp-apps-ui
