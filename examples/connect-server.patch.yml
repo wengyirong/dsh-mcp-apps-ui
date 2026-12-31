@@ -1,6 +1,40 @@
 # Configure the plugin row inserted by this bundle.
 # Put this in the profile's cordis.patch.yml (or pass it as a --patch overlay)
 # and adjust the values. One row connects to one MCP server.
+- id: dsh-mcp-apps-ui
+  name: dsh-mcp-apps-ui
+  config:
+    transport: stdio
+    serverName: my-server
+    command: node
+    args:
+      - 'C:/path/to/your/mcp-apps-server.mjs'
+    env: {}
+    cwd: ''
+    toolCallTimeoutMs: 60000
+  disabled: false
+
+# Example: hdf-semantic over stdio (replace the placeholders).
+#    transport: stdio
+#    serverName: hdf-semantic
+#    command: 'C:/path/to/node.exe'
+#    args: ['C:/path/to/server.cjs', '--registry', 'C:/path/to/semantic-model']
+#    env: { HDF_REGISTRY: 'C:/path/to/semantic-model' }
+#
+# Example: Streamable HTTP server.
+#    transport: streamable-http
+#    serverName: my-http-server
+#    url: 'https://example.com/mcp'
+#    headers: {}
+#
+# Additional servers: insert another row in the same patch:
+# - insert:
+#     - id: dsh-mcp-apps-ui-second
+#       name: dsh-mcp-apps-ui
+#       config: { ... }
+# Configure the plugin row inserted by this bundle.
+# Put this in the profile's cordis.patch.yml (or pass it as a --patch overlay)
+# and adjust the values. One row connects to one MCP server.
 - id: dsh-apps-ui
   name: dsh-apps-ui
   config:
