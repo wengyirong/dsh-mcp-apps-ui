@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "MCP Apps",
+    "description": "Connect an MCP Apps server and render its interactive HTML cards in the conversation. Set serverName plus command (or url) in Plugins settings; cards can call tools and read ui:// resources through a sandboxed bridge."
+  }
+}
