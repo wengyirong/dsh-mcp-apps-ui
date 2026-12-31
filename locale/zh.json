@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "MCP Apps 卡片",
+    "description": "连接 MCP Apps 服务器，在对话中渲染交互式 HTML 卡片。在“插件”设置里填写 serverName 和 command（或 url）后启用；卡片可通过沙箱桥调用工具、读取 ui:// 资源。"
+  }
+}
